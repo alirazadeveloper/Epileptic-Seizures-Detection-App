@@ -1,4 +1,4 @@
-# Epileptic Seizure Detection (Flask + Keras .h5)
+# Epileptic Seizure Detection (Flask + Keras)
 
 A minimal Flask web app that loads a Keras/TensorFlow `.h5` model and predicts **epileptic seizure** from an uploaded EEG `.wav` file.
 
